@@ -1,0 +1,15 @@
+.staff-page{display:flex;flex-direction:column;gap:20px;}
+.staff-header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.staff-search-wrap{position:relative;flex:1;min-width:200px;}
+.staff-search-icon{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--text-3);}
+.staff-search{width:100%;padding:10px 14px 10px 36px;border-radius:var(--r-full);border:1.5px solid var(--border);background:white;font-size:14px;color:var(--text);transition:all 0.2s;}
+.staff-search:focus{outline:none;border-color:var(--yellow-dark);box-shadow:0 0 0 3px rgba(191,215,48,0.18);}
+.staff-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;}
+.staff-card{padding:20px;}
+.staff-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;}
+.staff-avatar-lg{width:46px;height:46px;border-radius:var(--r-full);background:var(--grad);color:var(--text);font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center;}
+.staff-card-name{font-size:15px;font-weight:700;margin-bottom:3px;}
+.staff-card-email{font-size:13px;color:var(--text-2);margin-bottom:10px;}
+.staff-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;min-height:22px;}
+.chip{background:var(--hover);border:1px solid var(--border);border-radius:var(--r-full);padding:2px 10px;font-size:12px;color:var(--text-2);}
+.staff-card-actions{display:flex;gap:8px;}

@@ -1,0 +1,13 @@
+.reports-page{display:flex;flex-direction:column;gap:20px;}
+.rep-controls{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;}.rep-controls .oa-field{width:140px;}
+.rep-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.rep-stat{padding:22px;text-align:center;}
+.rep-si{width:42px;height:42px;border-radius:var(--r-md);display:flex;align-items:center;justify-content:center;margin:0 auto 12px;}
+.rep-si.yellow{background:var(--yellow-soft);color:var(--yellow-deep);}
+.rep-si.green{background:var(--green-light);color:var(--green-dark);}
+.rep-si.orange{background:var(--warn-bg);color:var(--orange);}
+.rep-val{font-size:30px;font-weight:800;font-family:var(--font-display);margin-bottom:4px;}
+.rep-lbl{font-size:13px;color:var(--text-2);}
+.rep-chart-card{padding:22px;}
+.rep-chart-hdr{margin-bottom:20px;}.rep-chart-hdr h3{font-size:15px;font-weight:600;margin-bottom:3px;}.rep-chart-hdr p{font-size:12.5px;color:var(--text-3);}
+@media(max-width:600px){.rep-summary{grid-template-columns:1fr;}}
